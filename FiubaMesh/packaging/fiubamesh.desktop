@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FiubaMesh
+Comment=Generador de mallas OpenFOAM
+Exec=FiubaMesh
+Icon=fiubamesh
+Terminal=false
+Categories=Science;Engineering;
+StartupWMClass=fiubamesh

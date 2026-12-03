@@ -1,7 +1,8 @@
 [package]
 name = "FiubaMesh"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
+description = "Generador de mallas OpenFOAM con interfaz gráfica"
 
 [dependencies]
 parry3d-f64 = "0.17.6"
@@ -11,3 +12,17 @@ eframe = { version = "0.37.0", features = ["persistence"] }
 egui_extras = { version = "0.37.0", features = ["all_loaders"] }
 image = { version = "0.25", features = ["jpeg", "png"] }
 rfd = "0.17.2"
+
+[package.metadata.deb]
+name = "fiubamesh"           
+maintainer = "Galante Marco, Giacopello Marco, Dionesalvi Juan Francisco, Guerrero Nicolás"
+copyright = "2026, FiubaMesh team"
+extended-description = "Interfaz para configurar y ejecutar mallados con OpenFOAM."
+depends = "$auto, psmisc"     
+section = "science"
+priority = "optional"
+assets = [
+    ["target/release/FiubaMesh", "usr/bin/", "755"],
+    ["packaging/fiubamesh.desktop", "usr/share/applications/", "644"],
+    ["packaging/logo.png", "usr/share/icons/hicolor/256x256/apps/fiubamesh.png", "644"],
+]

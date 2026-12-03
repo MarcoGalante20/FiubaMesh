@@ -14,9 +14,10 @@ use crate::engine::user_inputs::{UserInputs};
 
 fn main() -> eframe::Result<()> {
     let mut viewport = egui::ViewportBuilder::default()
-        .with_inner_size([720.0, 560.0])
-        .with_min_inner_size([720.0, 560.0])
-        .with_resizable(true);
+        .with_inner_size([854.0, 600.0])
+        .with_min_inner_size([854.0, 600.0])
+        .with_resizable(true)
+        .with_app_id("fiubamesh"); 
     
     if let Some(icon) = load_icon() {
         viewport = viewport.with_icon(icon);
